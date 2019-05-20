@@ -1,9 +1,9 @@
 ## Empresa
 
-Conheça um pouco mais sobre a Escodoo: [A empresa](https://www.trustcode.com.br/empresa)
+Conheça um pouco mais sobre a Escodoo: [A empresa](https://www.escodoo.com.br/empresa)
 
 O que fazer no primeiro dia: 
-* Ler a Cultura da Empresa - [CultureCode](https://www.trustcode.com.br/cultura)
+* Ler a Cultura da Empresa - [CultureCode](https://www.escodoo.com.br/cultura)
 * Realizar os procedimentos administrativos
 
 
@@ -11,7 +11,7 @@ O que fazer no primeiro dia:
 
 * [Odoo](https://www.odoo.com)
 * [Odoo Brasil](https://github.com/Trust-Code/odoo-brasil/)
-* [Escodoo Apps](https://www.odoo.com/apps/modules/browse?author=TrustCode)
+* [Escodoo Apps](https://www.odoo.com/apps/modules/browse?author=Escodoo)
 
 
 ## RH
