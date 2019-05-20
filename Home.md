@@ -25,11 +25,11 @@ O que fazer no primeiro dia:
 
 ### Se você trabalha no suporte
 
-* [Procedimentos e treinamento do suporte](https://github.com/Trust-Code/company/wiki/Passo-a-passo-do-suporte)
+* [Procedimentos e treinamento do suporte](https://github.com/Escodoo/company/wiki/Passo-a-passo-do-suporte)
 
 ### Se você trabalha no desenvolvimento
 
-* [Estagiários devem começar por aqui](https://github.com/Trust-Code/walkthrough-development)
+* [Estagiários devem começar por aqui](https://github.com/Escodoo/walkthrough-development)
 
 ## Informações sobre o Odoo
 
