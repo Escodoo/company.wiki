@@ -2,8 +2,6 @@
 
 Conheça um pouco mais sobre a Escodoo: [A empresa](https://www.trustcode.com.br/empresa)
 
-Odoo Gold Partner: [Odoo](https://www.trustcode.com.br/tecnologia)
-
 O que fazer no primeiro dia: 
 * Ler a Cultura da Empresa - [CultureCode](https://www.trustcode.com.br/cultura)
 * Realizar os procedimentos administrativos
