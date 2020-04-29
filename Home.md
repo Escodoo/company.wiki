@@ -10,8 +10,7 @@ O que fazer no primeiro dia:
 ## Nosso Produto
 
 * [Odoo](https://www.odoo.com)
-* [Odoo Brasil](https://github.com/Trust-Code/odoo-brasil/)
-* [Escodoo Apps](https://www.odoo.com/apps/modules/browse?author=Escodoo)
+* [Localização BR OCA](https://github.com/oca/l10n-brazil)
 
 
 ## RH
