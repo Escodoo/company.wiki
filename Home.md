@@ -1,10 +1,6 @@
 ## Empresa
 
-Conheça um pouco mais sobre a Escodoo: [A empresa](https://www.escodoo.com.br/empresa)
-
-O que fazer no primeiro dia: 
-* Ler a Cultura da Empresa - [CultureCode](https://www.escodoo.com.br/cultura)
-* Realizar os procedimentos administrativos
+Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/aboutus)
 
 
 ## Nosso Produto
