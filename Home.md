@@ -48,8 +48,7 @@ O que fazer no primeiro dia:
 ## Ferramentas
 
 * Desenvolvimento
-    * [Atom](https://atom.io/)
-    * [VsCode](https://code.visualstudio.com/)
+    * [Pycharm](https://www.jetbrains.com/pycharm/)
 
 ## Leituras Diversas
 * Python
