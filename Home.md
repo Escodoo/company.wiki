@@ -3,7 +3,7 @@
 Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/aboutus)
 
 
-## Nosso Produto
+## Ecossistema Odoo/OCA
 
 * [Odoo](https://www.odoo.com)
 * [Localização BR OCA](https://github.com/oca/l10n-brazil)
