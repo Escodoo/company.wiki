@@ -6,7 +6,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ## Ecossistema Odoo/OCA
 
 * [Odoo](https://www.odoo.com)
-* [Localização BR OCA](https://github.com/oca/l10n-brazil)
+* [Localização OCA/l10n-brazil](https://github.com/oca/l10n-brazil)
 
 
 ## RH
@@ -28,9 +28,8 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Informações sobre o Odoo
 
-* Fórum Escodoo: [Perguntas](https://www.escodoo.com.br/forum/ajuda-1)
 * Fórum Odoo: [Perguntas](https://www.odoo.com/pt_BR/forum/help-1)
-* Instalação do Odoo: [Inglês](https://www.odoo.com/documentation/11.0/setup/install.html)
+* Instalação do Odoo: [Inglês](https://www.odoo.com/documentation/12.0/setup/install.html)
 * Documentação: [Desenvolvimento](https://www.odoo.com/documentation/12.0/)
 * Documentação: [Funcional](https://www.odoo.com/documentation/user/12.0/)
 * Valorização de Inventário no Odoo: [Métodos de custo](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
