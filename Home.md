@@ -40,7 +40,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ## Ferramentas
 
 * Desenvolvimento
-    * [Pycharm](https://www.jetbrains.com/pycharm/)
+    * [pycharm](https://www.jetbrains.com/pycharm/)
     * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
     * [maintainer-tools](https://github.com/OCA/maintainer-tools)
     * [git-aggregator](https://github.com/acsone/git-aggregator)
