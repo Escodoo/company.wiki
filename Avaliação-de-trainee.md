@@ -53,7 +53,7 @@ Trabalhar de forma conjunta, respeitando ideias dos demais e contribuindo com me
 
 ### Ética:
 
-Apresentar uma conduta ética, levando em conta o que é correto perante a sociedade, respeitando o sigilo de informações estabelecido entre a Trust e o cliente. Não passar informações erradas deliberadamente. Tratar a todos com respeito. Respeitar normas da empresa e cumprir com os compromissos estabelecidos (pontualidade).
+Apresentar uma conduta ética, levando em conta o que é correto perante a sociedade, respeitando o sigilo de informações estabelecido entre a Escodoo e o cliente. Não passar informações erradas deliberadamente. Tratar a todos com respeito. Respeitar normas da empresa e cumprir com os compromissos estabelecidos (pontualidade).
 
 
 ### Pontuação:
