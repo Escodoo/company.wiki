@@ -31,16 +31,20 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * Fórum Escodoo: [Perguntas](https://www.escodoo.com.br/forum/ajuda-1)
 * Fórum Odoo: [Perguntas](https://www.odoo.com/pt_BR/forum/help-1)
 * Instalação do Odoo: [Inglês](https://www.odoo.com/documentation/11.0/setup/install.html)
-* Documentação: [Desenvolvimento](https://www.odoo.com/documentation/11.0/)
-* Documentação: [Funcional](https://www.odoo.com/documentation/user/11.0/)
+* Documentação: [Desenvolvimento](https://www.odoo.com/documentation/12.0/)
+* Documentação: [Funcional](https://www.odoo.com/documentation/user/12.0/)
 * Valorização de Inventário no Odoo: [Métodos de custo](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
-* Contabilidade: [Lançamentos no Odoo](https://www.odoo.com/documentation/user/11.0/accounting/overview/main_concepts/memento.html)
+* Contabilidade: [Lançamentos no Odoo](https://www.odoo.com/documentation/user/12.0/accounting/overview/main_concepts/memento.html)
 
 
 ## Ferramentas
 
 * Desenvolvimento
     * [Pycharm](https://www.jetbrains.com/pycharm/)
+    * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
+    * [maintainer-tools](https://github.com/OCA/maintainer-tools)
+    * [git-aggregator](https://github.com/acsone/git-aggregator)
+    * [erpbrasil](https://github.com/erpbrasil)
 
 ## Leituras Diversas
 * Python
