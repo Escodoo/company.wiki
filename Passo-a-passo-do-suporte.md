@@ -14,10 +14,7 @@ Favor seguir esta sequência ao iniciar seus estudos sobre Odoo.
 Pergunte a alguém que já trabalha no suporte qual o ip do servidor de testes.
 
 O servidor possui instalado todas as versões com a qual trabalhamos nas seguintes portas:
-* < ip >:8040 - v10 Enterprise
-* < ip >:8050 - v10 Community
-* < ip >:8060 - v11 Enterprise
-* < ip >:8070 - v11 Community
+* < ip >:8070 - v12 Community
 
 Existem várias bases de teste já configuradas, escolha uma delas para fazer os testes e seguir a lista acima.
 
