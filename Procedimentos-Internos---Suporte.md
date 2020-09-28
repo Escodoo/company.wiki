@@ -1,1 +1,0 @@
-* [SLA Escodoo](https://www.trustcode.com.br/sla)
