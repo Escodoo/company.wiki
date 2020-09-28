@@ -12,8 +12,5 @@ Dicas da Escodoo:
 ## Ferramentas a se usar depois de familiarizado com a importação de dados.
 
 A ferramenta abaixo serve para importar grandes arquivos csv de dados, mudar parametros "worker" e "size" ajudam a melhorar performance e resolver problemas de concorrência.
-* Importação de dados otimizada - [odoo_csv_import](https://github.com/Trust-Code/odoo_csv_import)
 
-Para importação mais complicadas, onde por exemplo não possuímos IdExterno podemos usar o módulo a seguir:
-* [Módulo de importação dinâmica](https://github.com/Trust-Code/trustcode-addons/tree/11.0/dynamic_csv_importer)
 
