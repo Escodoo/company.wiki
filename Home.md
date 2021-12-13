@@ -40,15 +40,15 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Ferramentas
 
-* Desenvolvimento
-    * [pycharm](https://www.jetbrains.com/pycharm/)
-    * [git-aggregator](https://github.com/acsone/git-aggregator)
-    * [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
-    * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
-    * [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
+### Desenvolvimento
+* [pycharm](https://www.jetbrains.com/pycharm/)
+* [git-aggregator](https://github.com/acsone/git-aggregator)
+* [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
+* [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
+* [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
 
 ## Leituras Diversas
-* Python
+### Python
 
 ### Git
 * http://git-scm.com/docs/gittutorial
