@@ -5,8 +5,10 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Ecossistema Odoo/OCA
 
-* [Odoo](https://www.odoo.com)
+* [Odoo](https://github.com/odoo/odoo)
+* [OCA](https://github.com/oca)
 * [Localização OCA/l10n-brazil](https://github.com/oca/l10n-brazil)
+* [Biblioteca erpbrasil](https://github.com/erpbrasil)
 
 
 ## RH
@@ -40,10 +42,10 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 * Desenvolvimento
     * [pycharm](https://www.jetbrains.com/pycharm/)
-    * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
-    * [maintainer-tools](https://github.com/OCA/maintainer-tools)
     * [git-aggregator](https://github.com/acsone/git-aggregator)
-    * [erpbrasil](https://github.com/erpbrasil)
+    * [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
+    * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
+    * [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
 
 ## Leituras Diversas
 * Python
