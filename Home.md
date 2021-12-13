@@ -49,3 +49,8 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Leituras Diversas
 * Python
+
+### Git
+* http://git-scm.com/docs/gittutorial
+* https://github.com/PauloGoncalvesBH/treinamento-git
+* https://rogerdudler.github.io/git-guide/index.pt_BR.html
