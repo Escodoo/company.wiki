@@ -31,9 +31,10 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ## Informações sobre o Odoo
 
 * [Fórum Odoo](https://www.odoo.com/pt_BR/forum/help-1)
-* [Instalação do Odoo](https://www.odoo.com/documentation/14.0/setup/install.html)
+* [Documentação](https://www.odoo.com/documentation/14.0/)
 * [Documentação Usuário](https://www.odoo.com/documentation/14.0/applications.html)
 * [Documentação Desenvolvedor](https://www.odoo.com/documentation/14.0/developer.html)
+* [Documentação Instalação e Manutenção](https://www.odoo.com/documentation/14.0/administration.html)
 * [Valoração de Inventário no Odoo](https://www.odoo.com/documentation/14.0/applications/inventory_and_mrp/inventory/management/reporting/inventory_valuation_config.html)
 * [Contabilização Odoo](https://www.odoo.com/documentation/user/14.0/accounting/overview/main_concepts/memento.html)
 * [valuation_methods_anglo_saxon](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_anglo_saxon.html)
