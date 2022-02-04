@@ -74,3 +74,4 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * https://www.odoo.com/slides/human-resources-32
 * https://www.odoo.com/slides/helpdesk-51
 * https://www.odoo.com/slides/studio-31
+* https://www.odoo.com/slides/business-cases-37
