@@ -54,3 +54,23 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * http://git-scm.com/docs/gittutorial
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
+
+
+## Cursos
+
+* https://www.odoo.com/slides/getting-started-15
+* https://www.odoo.com/slides/features-and-global-settings-34
+* https://www.odoo.com/slides/crm-16
+* https://www.odoo.com/slides/accounting-19
+* https://www.odoo.com/slides/sales-17
+* https://www.odoo.com/slides/purchase-23
+* https://www.odoo.com/slides/invoicing-18
+* https://www.odoo.com/slides/project-and-timesheets-21
+* https://www.odoo.com/slides/inventory-24
+* https://www.odoo.com/slides/mrp-29
+* https://www.odoo.com/slides/website-25
+* https://www.odoo.com/slides/ecommerce-26
+* https://www.odoo.com/slides/events-63
+* https://www.odoo.com/slides/human-resources-32
+* https://www.odoo.com/slides/helpdesk-51
+* https://www.odoo.com/slides/studio-31
