@@ -1,6 +1,6 @@
 ## Leitura Obrigatória antes de Importar dados pela primeira vez.
 
-* [How to import data into Odoo](https://www.odoo.com/documentation/user/11.0/general/base_import/import_faq.html)
+* [How to import data into Odoo](https://www.odoo.com/documentation/14.0/applications/general/export_import_data.html)
 * [Tips and Tricks - Import data](https://www.odoo.com/pt_BR/slides/slide/import-export-and-mass-update-tips-and-tricks-472)
 
 Dicas da Escodoo:
