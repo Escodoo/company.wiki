@@ -11,13 +11,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Biblioteca erpbrasil](https://github.com/erpbrasil)
 
 
-## RH
-
-* [Horário de Trabalho]()
-* [Benefícios]()
-* [Plano de Sucesso - Estágios]()
-
-
 ## Primeiro dia na empresa
 
 ### Se você trabalha no suporte
@@ -26,7 +19,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ### Se você trabalha no desenvolvimento
 
-* [Estagiários devem começar por aqui](https://github.com/Escodoo/walkthrough-development)
+* [Estagiários devem começar por aqui](https://github.com/Escodoo/escodoo.github.io/wiki/Jornada-do-Desenvolvedor)
 
 ## Informações sobre o Odoo
 
