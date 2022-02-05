@@ -1,4 +1,4 @@
-# Walkthrough Development
+# Jornada do Desenvolvedor
 
 Linux:
 
