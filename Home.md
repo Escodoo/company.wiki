@@ -40,14 +40,33 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [valuation_methods_anglo_saxon](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_anglo_saxon.html)
 * [valuation_methods_continental](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
 
-## Ferramentas
 
-### Desenvolvimento
-* [pycharm](https://www.jetbrains.com/pycharm/)
-* [git-aggregator](https://github.com/acsone/git-aggregator)
-* [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
-* [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
-* [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
+
+## Canais
+* [Odoo](https://www.youtube.com/c/Odooapps)
+* [OCA](https://www.youtube.com/c/OdooCommunity)
+* [Odoo Mates](https://www.youtube.com/c/OdooMates)
+* [Cybrosys](https://www.youtube.com/user/cybroproduct)
+* [Escodoo](https://www.youtube.com/c/Escodoo)
+
+## Cursos
+* [Getting Started](https://www.odoo.com/slides/getting-started-15)
+* [Features and global settings](https://www.odoo.com/slides/features-and-global-settings-34)
+* [CRM](https://www.odoo.com/slides/crm-16)
+* [Accounting](https://www.odoo.com/slides/accounting-19)
+* [Sales](https://www.odoo.com/slides/sales-17)
+* [Purchase](https://www.odoo.com/slides/purchase-23)
+* [Invoicing](https://www.odoo.com/slides/invoicing-18)
+* [Project and Timesheet](https://www.odoo.com/slides/project-and-timesheets-21)
+* [Inventory](https://www.odoo.com/slides/inventory-24)
+* [MRP](https://www.odoo.com/slides/mrp-29)
+* [Website](https://www.odoo.com/slides/website-25)
+* [E-Commerce](https://www.odoo.com/slides/ecommerce-26)
+* [Events](https://www.odoo.com/slides/events-63)
+* [Human Resources](https://www.odoo.com/slides/human-resources-32)
+* [Helpdesk](https://www.odoo.com/slides/helpdesk-51)
+* [Studio](https://www.odoo.com/slides/studio-31)
+* [Business Cases](https://www.odoo.com/slides/business-cases-37)
 
 ## Leituras Diversas
 ### Python
@@ -57,23 +76,11 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
+## Ferramentas
 
-## Cursos
-
-* https://www.odoo.com/slides/getting-started-15
-* https://www.odoo.com/slides/features-and-global-settings-34
-* https://www.odoo.com/slides/crm-16
-* https://www.odoo.com/slides/accounting-19
-* https://www.odoo.com/slides/sales-17
-* https://www.odoo.com/slides/purchase-23
-* https://www.odoo.com/slides/invoicing-18
-* https://www.odoo.com/slides/project-and-timesheets-21
-* https://www.odoo.com/slides/inventory-24
-* https://www.odoo.com/slides/mrp-29
-* https://www.odoo.com/slides/website-25
-* https://www.odoo.com/slides/ecommerce-26
-* https://www.odoo.com/slides/events-63
-* https://www.odoo.com/slides/human-resources-32
-* https://www.odoo.com/slides/helpdesk-51
-* https://www.odoo.com/slides/studio-31
-* https://www.odoo.com/slides/business-cases-37
+### Desenvolvimento
+* [pycharm](https://www.jetbrains.com/pycharm/)
+* [git-aggregator](https://github.com/acsone/git-aggregator)
+* [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
+* [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
+* [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
