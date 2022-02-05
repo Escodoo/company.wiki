@@ -89,6 +89,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ### Desenvolvimento
 * [pycharm](https://www.jetbrains.com/pycharm/)
+* [pre-commit](https://pre-commit.com/)
 * [git-aggregator](https://github.com/acsone/git-aggregator)
 * [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
 * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
