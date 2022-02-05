@@ -77,6 +77,9 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
+### Odoo
+* [Instalação Odoo](https://www.odoo.com/documentation/14.0/administration/install/install.html)
+
 ## Ferramentas
 
 ### Desenvolvimento
