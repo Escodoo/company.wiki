@@ -11,6 +11,11 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Biblioteca erpbrasil](https://github.com/erpbrasil)
 
 
+## RH
+
+* [Avaliação de Trainee](https://github.com/Escodoo/escodoo.github.io/wiki/Avalia%C3%A7%C3%A3o-de-trainee)
+
+
 ## Primeiro dia na empresa
 
 ### Se você trabalha no desenvolvimento
