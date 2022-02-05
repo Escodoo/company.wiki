@@ -13,10 +13,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Primeiro dia na empresa
 
-### Se você trabalha no suporte
-
-* [Procedimentos e treinamento do suporte](https://github.com/Escodoo/company/wiki/Passo-a-passo-do-suporte)
-
 ### Se você trabalha no desenvolvimento
 
 * [Estagiários devem começar por aqui](https://github.com/Escodoo/escodoo.github.io/wiki/Jornada-do-Desenvolvedor)
