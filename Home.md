@@ -17,6 +17,8 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Odoo Guidelines](https://www.odoo.com/documentation/14.0/developer/misc/other/guidelines.html)
 * [Tradução OCA](https://odoo-community.org/page/translate)
 * [Tradução Odoo](https://github.com/odoo/odoo/wiki/Translations)
+* [OCA CLA](https://odoo-community.org/page/cla)
+* [OCA Contribuindo com Código](https://odoo-community.org/page/code)
 
 ## RH
 
@@ -79,6 +81,9 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ### Odoo
 * [Instalação Odoo](https://www.odoo.com/documentation/14.0/administration/install/install.html)
+
+### OCA
+* [Happy New Year to our OCA Community!](https://odoo-community.org/blog/the-oca-blog-1/post/happy-new-year-to-our-oca-community-115)
 
 ## Ferramentas
 
