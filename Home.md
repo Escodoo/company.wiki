@@ -10,6 +10,13 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Localização OCA/l10n-brazil](https://github.com/oca/l10n-brazil)
 * [Biblioteca erpbrasil](https://github.com/erpbrasil)
 
+## Contribuindo com o Odoo
+
+* [OCA](https://github.com/OCA/l10n-brazil/blob/12.0/CONTRIBUTING.md)
+* [OCA Guidelines](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/CONTRIBUTING.rst)
+* [Odoo Guidelines](https://www.odoo.com/documentation/14.0/developer/misc/other/guidelines.html)
+* [Tradução OCA](https://odoo-community.org/page/translate)
+* [Tradução Odoo](https://github.com/odoo/odoo/wiki/Translations)
 
 ## RH
 
