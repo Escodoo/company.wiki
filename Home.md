@@ -95,6 +95,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
 * [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
 
-### Mapeamento
+### Mapeamento e Modelagem
 * [Cawemo - BPMN](https://cawemo.com/)
 * [Miro - Lousa Digital](https://miro.com/)
