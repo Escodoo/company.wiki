@@ -45,7 +45,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 
 
-## Canais
+## Canais You Tube
 * [Odoo](https://www.youtube.com/c/Odooapps)
 * [OCA](https://www.youtube.com/c/OdooCommunity)
 * [Odoo Mates](https://www.youtube.com/c/OdooMates)
@@ -99,3 +99,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ### Mapeamento e Modelagem
 * [Cawemo - BPMN](https://cawemo.com/)
 * [Miro - Lousa Digital](https://miro.com/)
+
+## Comunidade
+* [Telegram OCA/l10n-brazil](https://t.me/odoobrazil)
