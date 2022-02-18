@@ -81,6 +81,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ### Odoo
 * [Instalação Odoo](https://www.odoo.com/documentation/14.0/administration/install/install.html)
+* [Working with domain and polish notations](https://www.surekhatech.com/blog/working-with-domain-and-polish-notations-in-od-1)
 
 ### OCA
 * [Happy New Year to our OCA Community!](https://odoo-community.org/blog/the-oca-blog-1/post/happy-new-year-to-our-oca-community-115)
