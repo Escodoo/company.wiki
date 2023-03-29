@@ -92,16 +92,41 @@ Criar uma imagem nova que servirá para os testes posteriores com banco de dados
 	- Fazer inserção, atualização e exclusão de registros nesta tabela.
 	- listar tabelas, usuários via psql
 	
-Git e Github:
+## Git e Github
 	
-	- Saber clonar repositórios
-	- O que é fork?
-	- Comandos básicos, (init, add, commit, pull, checkout)
-	- Remotes
- 	- Criar branchs e Pull Request
-	- Conhecer a ferramenta ungit.
+### Saber clonar repositórios
+
+`git clone https://github.com/usuario/repositorio.git`
+
+### O que é fork?
+
+Um fork é uma cópia de um repositório, permitindo que você faça alterações sem afetar o projeto original.
+
+### Comandos básicos (init, add, commit, pull, checkout)
+
+`git init`
+`git add .`
+`git commit -m "Mensagem do commit"`
+`git pull origin master`
+`git checkout -b nova_branch`
+
+### Remotes
+
+`git remote add origin https://github.com/usuario/repositorio.git`
+`git push -u origin master`
+
+### Criar branches e Pull Request
+
+Crie uma branch e faça alterações no código, depois faça um commit e push
+
+`git checkout -b minha_feature`
+`git add .`
+`git commit -m "Adiciona nova feature"`
+`git push origin minha_feature`
+
+No GitHub, vá até o repositório e clique em "Compare & pull request" para criar um Pull Request.
 	
-Python:
+## Python
 
 	- para que serve o comando pip
 	- criando virtualenv
