@@ -38,25 +38,49 @@ Exemplo: Editar o arquivo "arquivo.txt"
 
 `nano arquivo.txt`
 
-
 ## Docker
 
-	- Como instalar docker
-	- Listar imagens
-	- Listar containers
-	- Criar uma imagem através de Dockerfile, pode ser um hello-world
-	- Rodar um container
-	- Inspecionar, parar e iniciar o container
-	- Remover containers, imagens
+### Como instalar Docker
 
+Exemplo: [Instalar Docker no Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
-Objetivo final:
-	Criar uma imagem nova que servirá para os testes posteriores com banco de dados, git, etc.
+### Listar imagens
+
+`docker images`
+
+### Listar containers
+
+`docker ps -a`
+
+### Criar uma imagem através de Dockerfile (hello-world)
+
+`FROM alpine:latest`
+`CMD ["echo", "Hello, World!"]`
+
+### Construir a imagem
+
+`docker build -t hello-world .`
+
+### Rodar um container
+
+`docker run --name meu-container hello-world`
+
+### Inspecionar, parar e iniciar o container
+
+`docker inspect meu-container`
+`docker stop meu-container`
+`docker start meu-container`
+
+### Remover containers e imagens
+
+`docker rm meu-container`
+`docker rmi hello-world`
+
+### Objetivo final
+
+Criar uma imagem nova que servirá para os testes posteriores com banco de dados, git, etc.
 	
-
-
-
-Postgres:
+## Postgres
 
 	- Usar o docker para instalar o postgres
 	- saber os diretórios que o postgres é instalado
