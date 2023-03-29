@@ -2,33 +2,44 @@
 
 ## Linux
 
-### Saber instalar pacotes:
+### Saber instalar pacotes
 
 Exemplo: Instalar o pacote "wget"
 
 `sudo apt-get update`
 `sudo apt-get install wget`
 
-### Conhecer para que serve cada pasta no Linux:
+### Conhecer para que serve cada pasta no Linux
 
 Exemplo: /etc: Armazena arquivos de configuração do sistema.
 
-### Saber usar os comandos sudo, chown e chmod:
+### Saber usar os comandos sudo, chown e chmod
 
 Exemplo: Mudar a propriedade e permissão de um arquivo
 
 `sudo chown usuario:grupo arquivo.txt`
 `sudo chmod 755 arquivo.txt`
 
+### Conectar em uma máquina remota via SSH
 
-### Conectar em uma maquina remota via ssh
+Exemplo: Conectar-se a um servidor remoto
 
-### Remover, criar, e listar diretórios.
+`ssh usuario@servidor`
 
-### Edição basica de arquivos com nano
+### Remover, criar e listar diretórios
+
+Exemplo: Criar um diretório chamado "exemplo"
+
+`mkdir exemplo`
+
+### Edição básica de arquivos com nano
+
+Exemplo: Editar o arquivo "arquivo.txt"
+
+`nano arquivo.txt`
 
 
-Docker:
+## Docker
 
 	- Como instalar docker
 	- Listar imagens
