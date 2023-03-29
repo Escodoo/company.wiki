@@ -1,13 +1,31 @@
 # Jornada do Desenvolvedor
 
-Linux:
+## Linux
 
-	- Saber instalar pacotes.
-	- Conhecer para que serve cada pasta no linux
-	- Saber usar os comando sudo, chown, chmod
-	- Conectar em uma maquina remota via ssh
-	- Remover, criar, e listar diretórios.
-	- Edição basica de arquivos com nano
+### Saber instalar pacotes:
+
+Exemplo: Instalar o pacote "wget"
+
+`sudo apt-get update`
+`sudo apt-get install wget`
+
+### Conhecer para que serve cada pasta no Linux:
+
+Exemplo: /etc: Armazena arquivos de configuração do sistema.
+
+### Saber usar os comandos sudo, chown e chmod:
+
+Exemplo: Mudar a propriedade e permissão de um arquivo
+
+`sudo chown usuario:grupo arquivo.txt`
+`sudo chmod 755 arquivo.txt`
+
+
+### Conectar em uma maquina remota via ssh
+
+### Remover, criar, e listar diretórios.
+
+### Edição basica de arquivos com nano
 
 
 Docker:
