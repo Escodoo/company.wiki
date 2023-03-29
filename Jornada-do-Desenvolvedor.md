@@ -128,18 +128,33 @@ No GitHub, vá até o repositório e clique em "Compare & pull request" para cri
 	
 ## Python
 
-	- para que serve o comando pip
-	- criando virtualenv
-	- criar e rodas scripts básicos.
-	- desafio: criar um script que faz conexão com um servidor via ssh e instala o nginx no mesmo.
-	- desafio: criar um script que insere dados no banco de dados instalado 
-	  dentro do docker. (ex: cadastrar cliente)
-	- desafio: criar um script que lê um arquivo csv e mostre quantidade colunas, 
-	  linhas, e gera um outro csv apenas com as linhas de número par.
+### Para que serve o comando pip
+
+Pip é um gerenciador de pacotes Python, usado para instalar e gerenciar bibliotecas e dependências.
+
+### Criando virtualenv
+
+`python3 -m venv myenv`
+`source myenv/bin/activate`
+
+### Criar e rodar scripts básicos
+
+Exemplo: "hello_world.py"
+
+`print("Hello, World!")`
+
+### Rodar o script
+
+`python3 hello_world.py`
+
+### Desafios
+1. Criar um script que faz conexão com um servidor via SSH e instala o Nginx no mesmo.
+2. Criar um script que insere dados no banco de dados instalado dentro do Docker (ex: cadastrar cliente).
+3. Criar um script que lê um arquivo CSV e mostre quantidade de colunas, linhas, e gere um outro CSV apenas com as linhas de número par.
 	
 	
-Odoo:
+## Odoo
 	- TODO
 
-Ansible:
+## Ansible
 	- TODO
