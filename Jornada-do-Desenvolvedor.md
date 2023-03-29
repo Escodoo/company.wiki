@@ -82,15 +82,53 @@ Criar uma imagem nova que servirá para os testes posteriores com banco de dados
 	
 ## Postgres
 
-	- Usar o docker para instalar o postgres
-	- saber os diretórios que o postgres é instalado
-	- conectar ao postgres via psql
-	- trocar senha do usuário postgres
- 	- criar usuário novo
-	- criar banco de dados para o usuário
-	- criar tabelas  e entender primary key, foreign key, index;
-	- Fazer inserção, atualização e exclusão de registros nesta tabela.
-	- listar tabelas, usuários via psql
+### Usar o Docker para instalar o Postgres
+
+`docker run --name postgres -e POSTGRES_PASSWORD=senha -d postgres`
+
+### Saber os diretórios que o Postgres é instalado
+
+Exemplo: /var/lib/postgresql/data
+
+### Conectar ao Postgres via psql
+
+`docker exec -it postgres psql -U postgres`
+
+### Trocar senha do usuário postgres, criar usuário novo e banco de dados
+
+`ALTER USER postgres WITH PASSWORD 'nova_senha';`
+`CREATE USER novo_usuario WITH PASSWORD 'senha';`
+`CREATE DATABASE novo_banco OWNER novo_usuario;`
+
+### Criar tabelas e entender primary key, foreign key e index
+
+Exemplo: Criar uma tabela "clientes" e uma tabela "pedidos"
+
+`CREATE TABLE clientes (`
+    `id SERIAL PRIMARY KEY,`
+    `nome VARCHAR(255) NOT NULL,`
+    `email VARCHAR(255) UNIQUE NOT NULL`
+`);`
+
+`CREATE TABLE pedidos (`
+    `id SERIAL PRIMARY KEY,`
+    `cliente_id INTEGER REFERENCES clientes(id),`
+    `data DATE NOT NULL,`
+    `valor DECIMAL(10, NOT NULL`
+`);`
+
+`CREATE INDEX idx_cliente_id ON pedidos(cliente_id);`
+
+### Fazer inserção, atualização e exclusão de registros nesta tabela
+
+`INSERT INTO clientes (nome, email) VALUES ('Fulano', 'fulano@email.com');`
+`UPDATE clientes SET email='novo@email.com' WHERE id=1;`
+`DELETE FROM clientes WHERE id=1;`
+
+### Listar tabelas e usuários via psql
+
+`\dt`
+`\du`
 	
 ## Git e Github
 	
