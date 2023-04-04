@@ -67,6 +67,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Helpdesk](https://www.odoo.com/slides/helpdesk-51)
 * [Studio](https://www.odoo.com/slides/studio-31)
 * [Business Cases](https://www.odoo.com/slides/business-cases-37)
+* [Onboarding Accounting](https://www.odoo.com/pt_BR/slides/onboarding-accounting-67)
 
 ## Leituras Diversas
 ### Python
