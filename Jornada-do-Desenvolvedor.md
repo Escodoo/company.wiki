@@ -196,3 +196,7 @@ Exemplo: "hello_world.py"
 
 ## Ansible
 	- TODO
+
+# Links Importantes:
+- [Configuração do Docker e VsCode para desenvolvimento no Odoo](https://www.youtube.com/watch?v=9haSlj0Bqpw)
+- [Configuração do Docker Volumes e Plugins no VsCode](https://www.youtube.com/watch?v=q6MhgKxnK2I)
