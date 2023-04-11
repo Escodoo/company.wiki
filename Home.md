@@ -24,6 +24,14 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Primeiro dia na empresa
 
+### Geral (WIP)
+
+* Criação de conta no GitHub
+* Assinatura da CLA
+* Começar a seguir projetos da OCA como https://github.com/oca/l10n-brazil
+* Criar conta no telegram
+* Entrar nos grupos Odoo do Telegram
+
 ### Se você trabalha no desenvolvimento
 
 * [Estagiários devem começar por aqui](https://github.com/Escodoo/escodoo.github.io/wiki/Jornada-do-Desenvolvedor)
