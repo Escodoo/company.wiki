@@ -100,7 +100,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [git-aggregator](https://github.com/acsone/git-aggregator)
 * [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
 * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
-* [escodoo-oca-addons-repo-template](https://github.com/Escodoo/oca-addons-repo-template)
+* [oca-addons-repo-template](https://github.com/OCA/oca-addons-repo-template)
 
 ### Mapeamento e Modelagem
 * [Cawemo - BPMN](https://cawemo.com/)
