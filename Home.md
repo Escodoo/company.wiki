@@ -108,3 +108,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ## Comunidade
 * [Telegram OCA/l10n-brazil](https://t.me/odoobrazil)
+
+## Repositórios Escodoo - Procedimentos
+* [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
