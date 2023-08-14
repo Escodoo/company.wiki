@@ -102,6 +102,98 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
 * [oca-addons-repo-template](https://github.com/OCA/oca-addons-repo-template)
 
+### Doodba
+* [Uso diário](https://github.com/Tecnativa/doodba-copier-template/blob/main/docs/daily-usage.md)
+
+#### Preparando Host
+
+```
+sudo apt update
+sudo apt upgrade
+
+sudo apt install apt-transport-https ca-certificates curl software-properties-common
+
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+sudo echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+sudo apt update
+sudo apt-cache policy docker-ce
+sudo apt install docker-ce docker-compose
+sudo apt install python3-pip python3-venv
+
+python3 -m pip install --user pipx
+export PATH=$PATH:/home/escodoo/.local/bin
+# considere adicionar o caminho .local/bin no PATH (.bashrc) ou export PATH=$PATH:$HOME/.local/bin
+pipx install invoke
+pipx install pre-commit
+pipx install copier==7.0.1
+pipx ensurepath
+
+copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name
+
+cd /path/project_name
+
+invoke develop
+invoke img-build
+invoke git-aggregate
+invoke resetdb
+invoke preparedb
+invoke start
+
+https://localhost:14069 (14,15,16.. o inicio muda de acordo com a versão configurada)
+```
+
+#### Backups
+
+Backups are only available in the production environment. They are provided by
+[docker-duplicity](https://github.com/Tecnativa/docker-duplicity). The structure of the
+backed up folder:
+
+```
+├── prod.sql
+└── odoo/
+    ├── addons/
+    └── filestore/
+        └── prod/
+            ├── ...
+            └── ...
+
+```
+
+To make backup immediatly execute following command:
+
+```sh
+# Executes all jobs scheduled for daily run.
+# With default configuration it's equal to making full backup
+docker-compose -f prod.yaml exec backup /etc/periodic/daily/jobrunner
+```
+
+To restore backup:
+
+```sh
+# stop odoo if it's running
+docker-compose -f prod.yaml stop odoo
+
+# start backup and db
+docker-compose -f prod.yaml up -d backup
+
+# switch to some version
+docker-compose -f prod.yaml exec backup restore --time TIME_IN_BACKUP_NAME --force
+
+# ⚠️ DELETE PRODUCTION database
+docker-compose -f prod.yaml exec backup dropdb DATABASENAME
+
+# create new empty database
+docker-compose -f prod.yaml exec backup createdb DATABASENAME
+
+# restore database
+docker-compose -f prod.yaml exec backup sh -c 'psql -f $SRC/$PGDATABASE.sql'
+
+# start odoo
+docker-compose -f prod.yaml up -d
+```
+
 ### Mapeamento e Modelagem
 * [Cawemo - BPMN](https://cawemo.com/)
 * [Miro - Lousa Digital](https://miro.com/)
