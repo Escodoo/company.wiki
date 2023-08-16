@@ -1,6 +1,7 @@
 ## Doodba
 
 * Inicializando uma base de dados, Instalação e Atualização de Módulos
+
 * [Uso Diário Doodba Original](https://github.com/Tecnativa/doodba-copier-template/blob/main/docs/daily-usage.md)
 
 ### Inicializando uma base de dados
