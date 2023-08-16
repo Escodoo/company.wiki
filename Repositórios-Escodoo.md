@@ -4,7 +4,7 @@
 copier copy gh:oca/oca-addons-repo-template ./path/repo-name
 ```
 Acesse Settiungs/Security/Secrets and Variables/Actions e crie dois secrets:
-* CODECOV_TOKEN (obtenha o token acessando o repositório pelo codecov.io)
+* CODECOV_TOKEN (obtenha o token acessando o repositório pelo https://app.codecov.io/gh/Escodoo)
 * GIT_PUSH_TOKEN (este é utilizado para gerar o arquivo .pot dos módulos)
 
 ## Criando uma branch vazia
