@@ -203,3 +203,6 @@ docker-compose -f prod.yaml up -d
 
 ## Repositórios Escodoo - Procedimentos
 * [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
+
+## Uso diário
+* [Usu diário](https://github.com/Escodoo/escodoo.github.io/wiki/uso-diario)
