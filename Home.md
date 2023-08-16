@@ -205,4 +205,4 @@ docker-compose -f prod.yaml up -d
 * [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
 
 ## Uso diário
-* [Uso diário](https://github.com/Escodoo/escodoo.github.io/wiki/uso-diario)
+* [Uso diário](https://github.com/Escodoo/escodoo.github.io/wiki/Uso-Di%C3%A1rio)
