@@ -175,6 +175,8 @@ copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name
 cd /path/project_name
 ```
 
+#### Iniciando Serviços Docker
+
 ```
 invoke develop
 ```
@@ -206,19 +208,18 @@ invoke preparedb
 ```
 invoke start
 ```
+
+#### Acessando os Serviços
+
 Para acessar os serviços, informe a URL correspondente. Note que a numeração da porta varia conforme a versão do Odoo. Por exemplo, para a versão 14.0 do Odoo, a porta é 14069; já para a versão 16.0, a porta é 16069.
 
-Acessando Odoo
-https://localhost:14069
+* Acessando Odoo: https://localhost:14069
 
-Acessando Mailhog (https://github.com/mailhog/MailHog)
-https://localhost:14025
+* Acessando Mailhog: https://localhost:14025 - [Saiba mais](https://github.com/mailhog/MailHog)
 
-Acessando pgweb (https://github.com/sosedoff/pgweb)
-https://localhost:14081
+* Acessando pgweb: https://localhost:14081 - [Saiba mais](https://github.com/sosedoff/pgweb)
 
-Acessando wdb (https://github.com/Kozea/wdb)
-https://localhost:14984
+* Acessando wdb: https://localhost:14984 - [Saiba mais](https://github.com/Kozea/wdb)
 
 #### Backups
 
