@@ -101,6 +101,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [escodoo-bobtemplates](https://github.com/Escodoo/bobtemplates.odoo)
 * [escodoo-maintainer-tools](https://github.com/Escodoo/maintainer-tools)
 * [oca-addons-repo-template](https://github.com/OCA/oca-addons-repo-template)
+* [OdooTerminal](https://github.com/Tardo/OdooTerminal)
 
 ### Doodba
 * [Uso diário](https://github.com/Tecnativa/doodba-copier-template/blob/main/docs/daily-usage.md)
