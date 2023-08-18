@@ -168,7 +168,7 @@ sudo usermod -aG docker $(whoami)
 ```
 
 ```
-copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name
+copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE
 ```
 
 ```
