@@ -111,39 +111,114 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ```
 sudo apt update
 sudo apt upgrade
-
-sudo apt install apt-transport-https ca-certificates curl software-properties-common
-
-sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-
-sudo echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-
-sudo apt update
-sudo apt-cache policy docker-ce
-sudo apt install docker-ce docker-compose
-sudo apt install python3-pip python3-venv
-
-python3 -m pip install --user pipx
-export PATH=$PATH:/home/escodoo/.local/bin
-# considere adicionar o caminho .local/bin no PATH (.bashrc) ou export PATH=$PATH:$HOME/.local/bin
-pipx install invoke
-pipx install pre-commit
-pipx install copier==7.0.1
-pipx ensurepath
-
-copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name
-
-cd /path/project_name
-
-invoke develop
-invoke img-build
-invoke git-aggregate
-invoke resetdb
-invoke preparedb
-invoke start
-
-https://localhost:14069 (14,15,16.. o inicio muda de acordo com a versão configurada)
 ```
+
+```
+sudo apt install apt-transport-https ca-certificates curl software-properties-common
+```
+
+```
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
+
+```
+sudo echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+
+```
+sudo apt update
+```
+
+```
+sudo apt-cache policy docker-ce
+```
+
+```
+sudo apt install docker-ce docker-compose python3-pip python3-venv
+```
+
+```
+python3 -m pip install --user pipx
+```
+
+```
+export PATH=$PATH:/home/escodoo/.local/bin
+```
+
+```
+pipx install invoke
+```
+
+```
+pipx install pre-commit
+```
+
+```
+pipx install copier
+```
+
+```
+pipx ensurepath
+```
+
+Se seu usuário não for o root, execute a linha abaixo e reinicie a maquina.
+
+```
+sudo usermod -aG docker $(whoami)
+```
+
+```
+copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name
+```
+
+```
+cd /path/project_name
+```
+
+```
+invoke develop
+```
+
+```
+invoke img-build
+```
+
+```
+invoke git-aggregate
+```
+
+```
+docker-compose run -i l10n_br_coa,l10n_br_account --stop-after-init
+```
+
+```
+docker-compose run -i l10n_br_coa_simple,l10n_br_coa_generic --stop-after-init]
+```
+
+```
+docker-compose run -i l10n_br_coa_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
+```
+
+```
+invoke preparedb
+```
+
+```
+invoke start
+```
+Para acessar os serviços, informe a URL correspondente. Note que a numeração da porta varia conforme a versão do Odoo. Por exemplo, para a versão 14.0 do Odoo, a porta é 14069; já para a versão 16.0, a porta é 16069.
+
+Acessando Odoo
+https://localhost:14069
+
+Acessando Mailhog (https://github.com/mailhog/MailHog)
+https://localhost:14025
+
+Acessando pgweb (https://github.com/sosedoff/pgweb)
+https://localhost:14081
+
+Acessando wdb (https://github.com/Kozea/wdb)
+https://localhost:14984
 
 #### Backups
 
