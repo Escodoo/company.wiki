@@ -283,3 +283,43 @@ docker-compose -f prod.yaml up -d
 
 ## Uso diário
 * [Uso diário](https://github.com/Escodoo/escodoo.github.io/wiki/Uso-Di%C3%A1rio)
+
+### Desenvolvimento
+
+#### Padrão nome de repositório e módulos de clientes
+```
+cliente-addons
+- cliente_hr_custom
+- cliente_crm_custom
+- cliente_sale_invoice_plan_custom
+```
+
+#### Padrão de nome de campos
+
+##### Modelo Herdado
+```
+class HrEmployee(models.Model):
+
+    _inherit = "hr.employee"
+
+    cliente_seniority_id = fields.Many2one(
+        comodel_name="cliente.hr.employee.seniority",
+        string='Seniority'
+    )
+    cliente_level = fields.Integer(string="Level")
+```
+
+##### Novo Modelo
+```
+class ClienteHrEmployeeSeniority(models.Model):
+
+    _name = "cliente.hr.employee.seniority"
+    _description = "Employee Seniority"
+    _order = 'sequence'
+
+    sequence = fields.Integer(name='Sequence', required=True)
+    code = fields.Char(name='Code', required=True)
+    name = fields.Char(name='Name', required=True, translate=True)
+```
+
+
