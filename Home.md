@@ -72,8 +72,6 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [E-Commerce](https://www.odoo.com/slides/ecommerce-26)
 * [Events](https://www.odoo.com/slides/events-63)
 * [Human Resources](https://www.odoo.com/slides/human-resources-32)
-* [Helpdesk](https://www.odoo.com/slides/helpdesk-51)
-* [Studio](https://www.odoo.com/slides/studio-31)
 * [Business Cases](https://www.odoo.com/slides/business-cases-37)
 * [Onboarding Accounting](https://www.odoo.com/pt_BR/slides/onboarding-accounting-67)
 
