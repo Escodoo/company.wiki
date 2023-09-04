@@ -27,7 +27,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ### Geral (WIP)
 
 * Criação de conta no GitHub
-* Assinatura da CLA
+* [Assinatura da CLA](https://odoo-community.org/about/cla)
 * Começar a seguir projetos da OCA como https://github.com/oca/l10n-brazil
 * Criar conta no telegram
 * Entrar nos grupos Odoo do Telegram
