@@ -196,7 +196,7 @@ docker-compose run odoo -i l10n_br_coa_simple,l10n_br_coa_generic --stop-after-i
 ```
 
 ```
-docker-compose run odoo -i l10n_br_coa_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
+docker-compose run odoo -i l10n_br_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
 ```
 
 ```
