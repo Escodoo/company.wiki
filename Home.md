@@ -48,6 +48,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [valuation_methods_anglo_saxon](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_anglo_saxon.html)
 * [valuation_methods_continental](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
 * [Cybrosys Odoo Books](https://www.cybrosys.com/odoo/odoo-books/)
+* [Importação e Exportação de Dados via Odoo](https://www.odoo.com/documentation/14.0/applications/general/export_import_data.html)
 
 
 ## Canais You Tube
