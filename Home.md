@@ -166,8 +166,25 @@ Se seu usuário não for o root, execute a linha abaixo e reinicie a maquina.
 sudo usermod -aG docker $(whoami)
 ```
 
+##### Rodando o Copier
+
 ```
 copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE
+```
+Exemplo domains_prod e domains_test
+```
+domains_prod:
+-   cert_resolver: le
+    entrypoints:
+    - websecure
+    hosts:
+    - escodoo.com.br
+    - www.escodoo.com.br
+    redirect_to: escodoo.com.br
+domains_test:
+-   hosts:
+    - test1.escodoo.com.br
+    - test2.doodba.escodoo.com.br
 ```
 
 ```
