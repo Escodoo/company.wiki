@@ -166,7 +166,7 @@ Se seu usuário não for o root, execute a linha abaixo e reinicie a maquina.
 sudo usermod -aG docker $(whoami)
 ```
 
-##### Rodando o Copier
+#### Rodando o Copier
 
 ```
 copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE
@@ -187,11 +187,11 @@ domains_test:
     - test2.doodba.escodoo.com.br
 ```
 
+#### Iniciando Serviços Docker
+
 ```
 cd /path/project_name
 ```
-
-#### Iniciando Serviços Docker
 
 ```
 invoke develop
