@@ -110,20 +110,16 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ## Comunidade
 * [Telegram OCA/l10n-brazil](https://t.me/odoobrazil)
 
-## Repositórios Escodoo - Procedimentos
-* [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
-
-## Uso diário
-* [Uso diário](https://github.com/Escodoo/escodoo.github.io/wiki/Uso-Di%C3%A1rio)
+## Escodoo 
 
 ### Desenvolvimento
 
 #### Padrão nome de repositório e módulos de clientes
 ```
 cliente-addons
-- cliente_hr_custom
-- cliente_crm_custom
-- cliente_sale_invoice_plan_custom
+- cliente_hr
+- cliente_crm
+- cliente_sale_invoice_plan
 ```
 
 #### Padrão de nome de campos
@@ -154,4 +150,5 @@ class ClienteHrEmployeeSeniority(models.Model):
     name = fields.Char(name='Name', required=True, translate=True)
 ```
 
-
+### Repositórios Escodoo - Procedimentos
+* [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
