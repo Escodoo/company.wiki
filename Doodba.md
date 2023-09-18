@@ -8,6 +8,8 @@ sudo apt update
 sudo apt upgrade
 ```
 
+### Instalando docker e docker-compose
+
 ```
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
 ```
@@ -31,6 +33,8 @@ sudo apt-cache policy docker-ce
 ```
 sudo apt install docker-ce docker-compose python3-pip python3-venv
 ```
+
+### Instalando requisitos para utilizar Doodba
 
 ```
 python3 -m pip install --user pipx
