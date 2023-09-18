@@ -1,7 +1,9 @@
 # Doodba
 * [Uso diário](https://github.com/Tecnativa/doodba-copier-template/blob/main/docs/daily-usage.md)
 
-## Preparando Host (guia para Sistemas Operacionais baseados em debian/ubuntu)
+## Preparando Host 
+
+Guia para Sistemas Operacionais baseados em debian/ubuntu
 
 ```
 sudo apt update
