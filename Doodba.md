@@ -95,6 +95,11 @@ cd /path/project_name
 invoke develop
 ```
 
+Observação: ao rodar este comando observe é gerado um link simbólico para o arquivo devel.yaml com o nome docker-compose.yml.
+
+![image](https://github.com/Escodoo/escodoo.github.io/assets/3595132/e7544c69-0e96-4e7f-ab4c-855aeaddaf07)
+
+
 ### Preparando build da imagem
 ```
 invoke img-build
@@ -121,9 +126,12 @@ invoke -m l10n_br_setup_tests
 
 ou
 ```
-docker-compose run odoo -i l10n_br_coa,l10n_br_account --stop-after-init
-docker-compose run odoo -i l10n_br_coa_simple,l10n_br_coa_generic --stop-after-init
-docker-compose run odoo -i l10n_br_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
+docker-compose run odoo -i l10n_br_setup_tests --stop-after-init
+```
+
+ou
+```
+docker-compose -f devel.yaml run odoo -i l10n_br_setup_tests --stop-after-init
 ```
 
 ### Iniciando Serviço
