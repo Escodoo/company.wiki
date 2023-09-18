@@ -83,39 +83,50 @@ domains_test:
     - test2.doodba.escodoo.com.br
 ```
 
-## Iniciando Serviços Docker
+## Iniciando Ambiente de Desenvolvimento
 
 ```
 cd /path/project_name
 ```
 
+### Preparando ambiente develop
+
 ```
 invoke develop
 ```
 
+### Preparando build da imagem
 ```
 invoke img-build
 ```
 
+### Preparando código fonte do projeto
 ```
 invoke git-aggregate
 ```
 
-```
-docker-compose run odoo -i l10n_br_coa,l10n_br_account --stop-after-init
-```
-
-```
-docker-compose run odoo -i l10n_br_coa_simple,l10n_br_coa_generic --stop-after-init
-```
-
-```
-docker-compose run odoo -i l10n_br_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
-```
+### Preparando banco de dados devel 
 
 ```
 invoke preparedb
 ```
+
+Caso já tenha o banco **devel**, é possivel reiniciar o mesmo usando o `invoke resetdb` antes do `invoke preparedb`. 
+
+
+### Instalando módulos localização brasileira
+```
+invoke -m l10n_br_setup_tests
+```
+
+ou
+```
+docker-compose run odoo -i l10n_br_coa,l10n_br_account --stop-after-init
+docker-compose run odoo -i l10n_br_coa_simple,l10n_br_coa_generic --stop-after-init
+docker-compose run odoo -i l10n_br_sale,l10n_br_purchase,l10n_br_zip,l10n_br_resource --stop-after-init
+```
+
+### Iniciando Serviço
 
 ```
 invoke start
