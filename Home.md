@@ -118,7 +118,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 ```
 cliente-addons
 - cliente_hr
-- cliente_hr_nova_funcionalidade
+- cliente_nova_funcionalidade
 - cliente_crm
 - cliente_sale_invoice_plan
 ```
