@@ -2,7 +2,6 @@
 
 Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/aboutus)
 
-
 ## Ecossistema Odoo/OCA
 
 * [Odoo](https://github.com/odoo/odoo)
@@ -20,7 +19,9 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Tradução Odoo](https://github.com/odoo/odoo/wiki/Translations)
 * [OCA CLA](https://odoo-community.org/page/cla)
 * [OCA Contribuindo com Código](https://odoo-community.org/page/code)
-
+* [OCA Module Migration Tutorial 14.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-14.0)
+* [OCA Module Migration Tutorial 15.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-15.0)
+* [OCA Module Migration Tutorial 16.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-16.0)
 
 ## Primeiro dia na empresa
 
