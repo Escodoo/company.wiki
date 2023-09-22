@@ -208,6 +208,6 @@ docker-compose -f prod.yaml exec backup sh -c 'psql -f $SRC/$PGDATABASE.sql'
 docker-compose -f prod.yaml up -d
 ```
 
-# Solucionando problemas
+# Solucionando Problemas
 
 * [Increase Inotify Watcher (File Watch Limit)](https://dev.to/rubiin/ubuntu-increase-inotify-watcher-file-watch-limit-kf4)
