@@ -207,3 +207,7 @@ docker-compose -f prod.yaml exec backup sh -c 'psql -f $SRC/$PGDATABASE.sql'
 # start odoo
 docker-compose -f prod.yaml up -d
 ```
+
+# Solucionando problemas
+
+* [Increase Inotify Watcher (File Watch Limit)](https://dev.to/rubiin/ubuntu-increase-inotify-watcher-file-watch-limit-kf4)
