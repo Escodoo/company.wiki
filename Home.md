@@ -118,9 +118,9 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 #### Padrão nome de repositório e módulos de clientes
 ```
 cliente-addons
-- cliente_hr
-- cliente_crm
-- cliente_sale_invoice_plan
+- cliente_hr_custom
+- cliente_crm_custom
+- cliente_sale_invoice_plan_custom
 - cliente_nova_funcionalidade
 ```
 
