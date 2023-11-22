@@ -7,19 +7,15 @@ Acesse Settings/Security/Secrets and Variables/Actions e crie dois secrets:
 * CODECOV_TOKEN (obtenha o token acessando o repositório pelo https://app.codecov.io/gh/Escodoo)
 * GIT_PUSH_TOKEN (este é utilizado para gerar o arquivo .pot dos módulos)
 
-
-## Exportando GITHUB_TOKEN
-```
-export GITHUB_TOKEN=seutoken
-```
-
 ## Criando uma branch vazia
 ```
+export GITHUB_TOKEN=seutoken
 oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
 
 ## Criando Issue de Migração
 ```
+export GITHUB_TOKEN=seutoken
 oca-create-migration-issue -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
 
