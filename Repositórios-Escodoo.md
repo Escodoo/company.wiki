@@ -12,12 +12,11 @@ Acesse Settings/Security/Secrets and Variables/Actions e crie dois secrets:
 export GITHUB_TOKEN=seutoken
 oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
+Depois de criar uma branch vazia, execute o copier dentro da pasta para que os arquivos do template do repositório sejam criados.
 
 ## Criando Issue de Migração
 ```
 export GITHUB_TOKEN=seutoken
 oca-create-migration-issue -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
-
-Depois de criar uma branch vazia, execute o copier dentro da pasta para que os arquivos do template do repositório sejam criados.
 
