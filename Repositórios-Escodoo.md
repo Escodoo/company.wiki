@@ -10,7 +10,11 @@ Acesse Settiungs/Security/Secrets and Variables/Actions e crie dois secrets:
 ## Criando uma branch vazia
 
 ```
-oca-migrate-branch-empty -p stock-addons -t Escodoo -e email@email.com.br 12.0 14.0
+oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
+```
+## Criando Issue de Migração
+```
+oca-create-migration-issue -p epa-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
 
 Depois de criar uma branch vazia, execute o copier dentro da pasta para que os arquivos do template do repositório sejam criados.
