@@ -14,6 +14,8 @@ cd stock-addons
 oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 copier copy gh:oca/oca-addons-repo-template . --trust
 git add .
+pre-commit
+git add .
 git commit -m "Prepare branch 14.0"
 git push
 ```
