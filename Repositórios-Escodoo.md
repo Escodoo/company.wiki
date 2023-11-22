@@ -10,7 +10,9 @@ Acesse Settings/Security/Secrets and Variables/Actions e crie dois secrets:
 ## Criando uma branch vazia
 ```
 export GITHUB_TOKEN=seutoken
+cd stock-addons
 oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
+copier copy gh:oca/oca-addons-repo-template . --trust
 ```
 Depois de criar uma branch vazia, execute o copier dentro da pasta para que os arquivos do template do repositório sejam criados.
 
