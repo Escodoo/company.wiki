@@ -14,7 +14,7 @@ oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodo
 ```
 ## Criando Issue de Migração
 ```
-oca-create-migration-issue -p epa-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
+oca-create-migration-issue -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
 ```
 
 Depois de criar uma branch vazia, execute o copier dentro da pasta para que os arquivos do template do repositório sejam criados.
