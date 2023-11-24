@@ -75,8 +75,7 @@ sudo usermod -aG docker $(whoami)
 copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE 
 ```
 
-### Versão Original da Tecnativa. Não contém bibliotecas e repositorios para rodar a localização brasileira
-Outra opção é gerar o ambiente utilizando o template padrão da Tecnativa
+### Versão Original da Tecnativa sem bibliotecas e repositórios para rodar com a localização brasileira
 ```
 copier copy https://github.com/tecnativa/doodba-copier-template /path/project_name --UNSAFE
 ```
