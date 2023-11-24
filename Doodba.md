@@ -70,9 +70,17 @@ sudo usermod -aG docker $(whoami)
 
 ## Rodando o Copier
 
+### Versão Escodoo 14.0 com bibliotecas e repositórios para rodar com a localização brasileira
 ```
-copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE
+copier copy https://github.com/Escodoo/doodba-copier-template /path/project_name --UNSAFE 
 ```
+
+### Versão Original da Tecnativa. Não contém bibliotecas e repositorios para rodar a localização brasileira
+Outra opção é gerar o ambiente utilizando o template padrão da Tecnativa
+```
+copier copy https://github.com/tecnativa/doodba-copier-template /path/project_name --UNSAFE
+```
+
 Exemplo domains_prod e domains_test
 ```
 domains_prod:
