@@ -1,5 +1,3 @@
-### Backup e restauração com OpenUpgrade
-
 #### Observações:
 
 - O nome do container é correspondente ao nome da sua pasta onde está localizado o doodba, exemplo doodba14.
