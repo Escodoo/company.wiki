@@ -216,6 +216,7 @@ class ClienteHrEmployeeSeniority(models.Model):
     docker compose run odoo odoo --stop-after-init --update all -d banco_13
     invoke start
     docker exec -t [nome_pastav13]_db_1 pg_dump -U odoo -d banco_13 > backup_13.sql
+    docker cp backup_13.sql [nome_pastav14]_odoo_1:/opt/odoo
     invoke stop
 
 #### Odoo 14
