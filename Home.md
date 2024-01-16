@@ -155,15 +155,15 @@ class ClienteHrEmployeeSeniority(models.Model):
 ### Repositórios Escodoo - Procedimentos
 * [Repositórios Escodoo](https://github.com/Escodoo/escodoo.github.io/wiki/Reposit%C3%B3rios-Escodoo)
 
-# Backup e restauração com OpenUpgrade
+## Backup e restauração com OpenUpgrade
 
-## Observações:
+### Observações:
 
 - O nome do container é correspondente ao nome da sua pasta onde está localizado o doodba, exemplo doodba14.
 - Logo, o nome do container inicia-se com doodba14 e o prefixo _.
 - Não devemos colocar o nome da pasta entre [ ], seria somente um exemplo.
 
-## Odoo 12
+### Odoo 12
 
 1 - Acesse o diretório:
 
@@ -179,7 +179,7 @@ class ClienteHrEmployeeSeniority(models.Model):
 
     docker cp backup_12.sql [nome_pastav13]_odoo_1:/opt/odoo
 
-## Odoo 13
+### Odoo 13
 
 1 - Acesse o diretório:
 
@@ -218,7 +218,7 @@ class ClienteHrEmployeeSeniority(models.Model):
     docker exec -t [nome_pastav13]_db_1 pg_dump -U odoo -d banco_13 > backup_13.sql
     invoke stop
 
-## Odoo 14
+### Odoo 14
 
 1 - Acesse o diretório:
 
