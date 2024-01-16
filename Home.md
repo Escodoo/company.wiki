@@ -189,7 +189,7 @@ class ClienteHrEmployeeSeniority(models.Model):
 
     invoke start
 
-3 - Altere o valor de ocb na coluna de (target) e (merges) por openupgrade:
+3 - Altere o valor de ocb na coluna de (target) e (merges) por openupgrade no arquivo repos.yaml:
 
     defaults:
         depth: $DEPTH_DEFAULT
