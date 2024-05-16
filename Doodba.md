@@ -134,7 +134,7 @@ Caso já tenha o banco **devel**, é possivel reiniciar o mesmo usando o `invoke
 
 ### Instalando módulos localização brasileira
 ```
-invoke -m l10n_br_setup_tests
+invoke install -m l10n_br_setup_tests
 ```
 
 ou
