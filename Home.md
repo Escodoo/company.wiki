@@ -108,6 +108,9 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Cawemo - BPMN](https://cawemo.com/)
 * [Miro - Lousa Digital](https://miro.com/)
 
+### Outras Ferramentas
+* [Gerador de Icones Odoo](https://spilymp.github.io/ibo/)
+
 ## Comunidade
 * [Telegram OCA/l10n-brazil](https://t.me/odoobrazil)
 
