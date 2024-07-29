@@ -110,6 +110,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 
 ### Outras Ferramentas
 * [Gerador de Icones Odoo](https://spilymp.github.io/ibo/)
+* [Gerador de Icones Odoo](https://codepen.io/fheodoo/pen/XWNawZd)
 
 ## Comunidade
 * [Telegram OCA/l10n-brazil](https://t.me/odoobrazil)
