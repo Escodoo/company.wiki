@@ -1,11 +1,25 @@
 ## Criando novo repositório
 
+Crie um novo repositório no github
+
+Localmente crie uma pasta do repositório
+
 ```
-copier copy gh:oca/oca-addons-repo-template ./path/repo-name
+cd /path/repo-name
+copier copy gh:oca/oca-addons-repo-template . --trust
+git init
+git add .
+git commit -m "[IMP] Initial Commit"
+git branch -M 14.0
+git remote add origin https://github.com/Escodoo/repo-name.git
+git push -u origin 14.0
 ```
+
 Acesse Settings/Security/Secrets and Variables/Actions e crie dois secrets:
 * CODECOV_TOKEN (obtenha o token acessando o repositório pelo https://app.codecov.io/gh/Escodoo)
 * GIT_PUSH_TOKEN (este é utilizado para gerar o arquivo .pot dos módulos)
+
+Obs. Lembre-se de configurar a permissão de escrita para o time de desenvolvedores ou dos reponsaveis pelo projeto.
 
 ## Criando uma branch vazia
 ```
