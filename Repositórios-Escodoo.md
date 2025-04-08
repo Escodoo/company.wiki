@@ -23,9 +23,11 @@ Obs. Lembre-se de configurar a permissão de escrita para o time de desenvolvedo
 
 ## Criando uma branch vazia
 ```
-export GITHUB_TOKEN=seutoken
+oca-github-login
 cd stock-addons
 oca-migrate-branch-empty -p stock-addons -e marcel.savegnago@gmail.com -t Escodoo 12.0 14.0
+git fetch
+git checkout 14.0
 copier copy gh:oca/oca-addons-repo-template . --trust
 git add .
 pre-commit
