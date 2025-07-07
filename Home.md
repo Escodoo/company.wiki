@@ -45,7 +45,7 @@ Conheça um pouco mais sobre a Escodoo: [A Empresa](https://www.escodoo.com.br/a
 * [Documentação Desenvolvedor](https://www.odoo.com/documentation/14.0/developer.html)
 * [Documentação Instalação e Manutenção](https://www.odoo.com/documentation/14.0/administration.html)
 * [Valoração de Inventário no Odoo](https://www.odoo.com/documentation/14.0/applications/inventory_and_mrp/inventory/management/reporting/inventory_valuation_config.html)
-* [Contabilização Odoo](https://www.odoo.com/documentation/user/14.0/accounting/overview/main_concepts/memento.html)
+* [Contabilização Odoo](https://www.odoo.com/documentation/16.0/pt_BR/applications/finance/accounting/get_started/cheat_sheet.html)
 * [valuation_methods_anglo_saxon](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_anglo_saxon.html)
 * [valuation_methods_continental](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
 * [Cybrosys Odoo Books](https://www.cybrosys.com/odoo/odoo-books/)
